@@ -2,6 +2,11 @@
 
 Personal developer portfolio website showcasing projects, technical skills, and professional background.
 
+
+## Preview
+
+![portfolio Preview](./docs/preview.png)
+
 ## Features
 
 - Hero section with introduction
